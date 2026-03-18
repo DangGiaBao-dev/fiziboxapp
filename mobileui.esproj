@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.VisualStudio.JavaScript.Sdk/1.0.2752196">
+  <PropertyGroup>
+    <!-- This command will be executed when you press the main 'Start' button -->
+    <!-- It runs your 'start' script from package.json -->
+    <StartupCommand>npm start</StartupCommand>
+    <!-- We are not using a specific test framework in this config -->
+    <JavaScriptTestFramework>None</JavaScriptTestFramework>
+    <!-- We don't need a separate build script for the F5/Debug experience -->
+    <ShouldRunBuildScript>false</ShouldRunBuildScript>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="%25ProgramData%25\**" />
+    <TypeScriptConfiguration Remove="%25ProgramData%25\**" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Remove="eas.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="src\type\" />
+  </ItemGroup>
+</Project>
